@@ -53,8 +53,8 @@ and continuous documentation using Git and GitHub.
 
 | Phase | Description | Status |
 |---|---|---|
-| Phase 0 | Repository and documentation setup | In Progress |
-| Phase 1 | Azure account and cost governance | Pending |
+| Phase 0 | Repository and documentation setup | Completed |
+| Phase 1 | Azure account and cost governance | In Progress |
 | Phase 2 | Azure virtual networking | Pending |
 | Phase 3 | Linux virtual machine deployment | Pending |
 | Phase 4 | Monitoring and alerting | Pending |
@@ -154,11 +154,9 @@ implementation phase is completed.
 
 ## Project Status
 
-**Current phase:** Phase 0 - Repository and documentation setup
+**Current phase:** Phase 1 - Azure account and cost governance
 
-This repository is actively maintained as the lab progresses.
-Planned configurations are distinguished from verified
-implementation results.
+**Completed milestone:** Phase 0 - Repository and documentation setup
 
 ## Author
 

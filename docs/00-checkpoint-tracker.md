@@ -44,11 +44,48 @@ results have been verified.
 | P0-DOC01 | Create project README | Passed |
 | P0-DOC02 | Create project plan and checkpoint tracker | Passed |
 | P0-SEC01 | Configure gitignore and review privacy | Passed |
-| P0-GIT01 | Commit and push initial documentation | In Progress |
-| P0-VAL03 | Verify published documentation | Pending |
-| P0-END | Phase 0 completion | Pending |
+| P0-GIT01 | Commit and push initial documentation | Passed |
+| P0-VAL03 | Verify published documentation | Passed |
+| P0-END | Phase 0 completion | Passed |
 
 ## Phase 0 — Verification Records
+
+### P0-GIT01
+
+- Initial project documentation committed successfully.
+- Commit ID: dc29473.
+- Commit message: docs: initialize Azure cloud operations lab.
+- Local main branch synchronized with origin/main.
+- Repository working tree verified as clean.
+- Documentation successfully published to GitHub.
+
+Result: Passed.
+
+### P0-VAL03
+
+- Public repository accessibility verified.
+- README rendered successfully.
+- Project badges displayed correctly.
+- Documentation directory accessible.
+- Project implementation plan rendered successfully.
+- Checkpoint tracker rendered successfully.
+- Visible Markdown tables displayed correctly.
+- Commit associated with the GitHub profile.
+- README documentation navigation verified.
+
+Result: Passed.
+
+### P0-END
+
+- Repository initialized and cloned successfully.
+- Git configuration verified.
+- Repository security controls configured.
+- Initial project documentation published.
+- Documentation workflow established.
+- Phase 0 implementation objectives achieved.
+- No Azure resources deployed during Phase 0.
+
+Result: Passed.
 
 ### P0-CFG01 and P0-VAL01
 
@@ -125,12 +162,29 @@ Result: Passed.
 Note: Ignore rules provide preventive protection but do
 not replace manual security reviews before committing files.
 
+## Phase 1 — Azure Account and Cost Governance
+
+| Checkpoint | Description | Status |
+|---|---|---|
+| P1-VAL01 | Verify Azure subscription | In Progress |
+| P1-CST01 | Verify free account eligibility and credits | Pending |
+| P1-CST02 | Review spending limit and billing protection | Pending |
+| P1-CFG01 | Select Azure deployment region | Pending |
+| P1-CFG02 | Create resource group | Pending |
+| P1-CFG03 | Configure resource tags | Pending |
+| P1-CFG04 | Configure budget notifications if supported | Pending |
+| P1-VAL02 | Validate governance configuration | Pending |
+| P1-EVD01 | Collect technical evidence | Pending |
+| P1-DOC01 | Create cost governance documentation | Pending |
+| P1-GIT01 | Commit and push Phase 1 documentation | Pending |
+| P1-END | Phase 1 completion | Pending |
+
 ## Overall Project Progress
 
 | Phase | Status |
 |---|---|
-| P0 - Repository and Documentation | In Progress |
-| P1 - Account and Cost Governance | Pending |
+| P0 - Repository and Documentation | Completed |
+| P1 - Account and Cost Governance | In Progress |
 | P2 - Virtual Networking | Pending |
 | P3 - Compute Deployment | Pending |
 | P4 - Monitoring and Alerting | Pending |
@@ -144,9 +198,9 @@ not replace manual security reviews before committing files.
 | OPEN-001 | Azure subscription eligibility | Pending |
 | OPEN-002 | Azure deployment region | Pending |
 | OPEN-003 | Free-tier resource availability | Pending |
-| OPEN-004 | Git push authentication | Pending |
+| OPEN-004 | Git push authentication | Resolved |
 | OPEN-005 | Git commit email privacy review | Resolved |
-| OPEN-006 | Published Markdown rendering | Pending |
+| OPEN-006 | Published Markdown rendering | Resolved |
 
 ## Documentation Policy
 
